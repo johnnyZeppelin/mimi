@@ -1,0 +1,1 @@
+python soiqa_resnet_advanced.py   --train_ids /home/jovyan/shared/sifanli/others/soiqa/train_set.txt   --test_ids /home/jovyan/shared/sifanli/others/soiqa/test_set.txt   --output_dir /home/jovyan/shared/sifanli/others/soiqa/output_advanced_2   --batch_size 12   --epochs 200   --lr 1e-4   --patience 15   --mode train
